@@ -1,4 +1,4 @@
-# *.cat
+# CAT
 Container File of some sorts.
 ## Header
 | Type | Description |
