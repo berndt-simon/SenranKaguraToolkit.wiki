@@ -1,5 +1,5 @@
 # CAT
-Container File of some sorts.
+General Purpose Container Format.
 ## Header
 | Type | Description |
 | --- | --- |
