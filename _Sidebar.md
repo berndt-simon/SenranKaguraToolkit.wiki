@@ -2,4 +2,6 @@
 
 [[Filetypes]]
 * [[filename.bin]]
-* [[*.cat]]
+* [[CAT]]
+* [[GXT]]
+* [[TMD]]
