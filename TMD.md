@@ -1,13 +1,13 @@
 # TMD
-Container for 3D-Model Data.
+Container for 3D-Model Data.  
+Shoutout to User _**RandomTBush**_ on the XeNTaX Forums for his Research on this!
 
 ## Header
-This Header is rather complex.  
-Fields marked with an Asterix are just some educated guesses but need further investigation.
+Fields marked with an Asterix are just some educated guesses but need further investigation.  
 Ranges may be viewed as a Combination of a Start-Offset and an Instance-Count.
 
-| Type | Description |
-| --- | --- |
+| Type | Description | Note |
+| --- | --- | --- |
 | uint32_t | Magic# ("tmd0" / 0x30646D74) |
 | uint16_t | Unknown |
 | FeatureLevel_t | TMD-Feature-Level |
@@ -23,7 +23,7 @@ Ranges may be viewed as a Combination of a Start-Offset and an Instance-Count.
 | Range_t | Unkown Range |
 | Range_t | PolyGroup-Data Range - see Polygroup_t|
 | Range_t | Face-Data Range - see Face_t|
-| RangeInv_t | Vertex-Data Range - see Vertex_t|
+| RangeInv_t | Vertex-Data Range - see Vertex_t| Count and Offset are switched on this one, thus RangeInv_t |
 | uint32_t | Unknown |
 | uint32_t | Unknown |
 | uint32_t | Unknown |
@@ -31,14 +31,13 @@ Ranges may be viewed as a Combination of a Start-Offset and an Instance-Count.
 | uint32_t | Unknown |
 | uint32_t | Unknown |
 | uint32_t | Unknown |
-| Range_t | Bone-Data Range - Bone_t|
+| Range_t | Bone-Data Range - Bone_t |
 | Range_t | Bone-Hierarchy-Data Range - BoneHierarchy_t |
 | Range_t | Texture-Info Range - Texture_t |
 | uint32_t | Blank-Terminator* |
 
 ### FeatureLevel_t
 Feature-Level of the Vertex-Format.  
-Shoutout to User _**RandomTBush**_ on the XeNTaX Forums for his Research on this! 
 
 | Type | Description |
 | --- | --- |
@@ -71,7 +70,7 @@ Bounding Box Type
 | float | Max-Z |
 
 ### Range_t
-Basic Range
+Range Interpretation of a Start and Count.
 
 | Type | Description |
 | --- | --- |
@@ -79,7 +78,7 @@ Basic Range
 | uint32_t | Count |
 
 ### RangeInv_t
-Basic Range but inverted Order of Elements
+Range Interpretation of a Start and Count but with inverted Order of Elements.
 
 | Type | Description |
 | --- | --- |
@@ -87,10 +86,10 @@ Basic Range but inverted Order of Elements
 | uint32_t | Start |
 
 ## BVH_t
-| Type | Description |
-| --- | --- |
-| Bounds_t| Bounding Box (min.xyz, max.xyz) |
-| uint32_t | Some sort of Offset (monotonically increasing from one Entry to the next) |
+| Type | Description | Note |
+| --- | --- | --- |
+| Bounds_t| Bounding Box |
+| uint32_t | Some sort of Offset | Monotonically increasing from one Entry to the next |
 | uint16_t | Unknown |
 | uint16_t | Unknown |
 
@@ -118,7 +117,6 @@ Instruction on how to Load the Raw-Data to Memory
 | --- | --- |
 | int32_t | Value |
 | int32_t | Bones |
-
 
 ##Bone_t
 | Type | Description |
