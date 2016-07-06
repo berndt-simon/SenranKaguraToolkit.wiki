@@ -8,7 +8,7 @@ Ranges may be viewed as a Combination of a Start-Offset and an Instance-Count.
 
 | Type | Description | Note |
 | --- | --- | --- |
-| uint32_t | Magic# ("tmd0" / 0x30646D74) |
+| uint32_t | Magic# | ("tmd0" / 0x30646D74) |
 | uint16_t | Unknown |
 | FeatureLevel_t | TMD-Feature-Level |
 | uint16_t | Unknown |
@@ -49,7 +49,7 @@ The LSB may be viewed as a C-Style Bitfield which encodes the presence of the fo
 | Type | Description |
 | --- | --- |
 | uint8_t:1 | Positions* |
-| uint8_t:1 | Normals* |
+| uint8_t:1 | Normals |
 | uint8_t:1 | UV-Coordinates_0 |
 | uint8_t:1 | UV-Coordinates_1 |
 | uint8_t:1 | UV-Coordinates_2* |
