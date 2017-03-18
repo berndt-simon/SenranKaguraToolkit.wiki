@@ -2,7 +2,8 @@
 
 [[Filetypes]]
 * [[filename.bin]]
-* [[CAT]]
+* [[CAT (Estival Versus)]]
+* [[CAT (Shinovi Versus)]]
 * [[GXT]]
 * [[TMD]]
 
