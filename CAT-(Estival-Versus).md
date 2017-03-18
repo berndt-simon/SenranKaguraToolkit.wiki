@@ -45,7 +45,7 @@ The third Sub-Header starts after the second Sub-Header.
 | uint32_t | Unknown Value | 1 |
 | uint32_t | Unknown Value | 0 |
 | uint32_t | Length of this Sub-Header | 256 |
-| uint32_t | Bytes until this Container Ends | Filesize - 256 | In general: Container-Size - This and previous Header-Sizes
+| uint32_t | Bytes until this Container Ends | Filesize - 768 | In general: Container-Size - This and previous Header-Sizes
 | uint32_t | Unknown Value | 0 |
 | uint32_t | Unknown Value | 2 |
 | [...]| Padding | 0 | Optional |
@@ -64,7 +64,7 @@ This Sub-Header contains Information about the Files within this Container.
 | uint32_t | Length of this Sub-Header | 256 | Again?
 | uint32_t | Length of this Sub-Hader and the following Filelisting-Block incl. Padding| 
 | uint32_t | Exact Length of the following Filelisting-Block without Padding |
-| uint32_t | Bytes until this Container Ends | Filesize - 256 | In general: Container-Size - This and previous Header-Sizes 
+| uint32_t | Bytes until this Container Ends | Filesize - (+1024) | In general: Container-Size - This and previous Header-Sizes 
 | [...]| Padding | 0 | Optional |
 
 ## Filelisting-Block
